@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+
+<title>Custom Classic's Collision &amp; Motorcycle Refinishing — Brandon, FL</title>
+<meta name="description" content="Custom Classic's Collision and Motorcycle Refinishing in Brandon, FL. Collision repair, flawless automotive paint, custom motorcycle refinishing, chrome deletes, headlight restoration and paint correction — honest flat quotes, not vague hourly rates. Rated 4.8 stars over 273 Google reviews.">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Custom Classic's — Collision & Motorcycle Refinishing, Brandon FL">
+<meta property="og:description" content="Flawless paint, custom motorcycle refinishing, chrome deletes and headlight restoration — honest flat quotes. 4.8★ over 273 reviews in Brandon, FL.">
+<meta property="og:url" content="https://wilsonramstead.github.io/custom-classics-collision/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1783791088594-acc82bbb7199?auto=format&fit=crop&w=1200&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Custom Classic's — Collision & Motorcycle Refinishing, Brandon FL">
+<meta name="twitter:description" content="Flawless paint, custom motorcycle refinishing, chrome deletes & headlight restoration — honest flat quotes. 4.8★ · 273 reviews.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1783791088594-acc82bbb7199?auto=format&fit=crop&w=1200&q=80">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Yantramanav:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#0C1016;
+    --ink-2:#0F141B;
+    --ink-3:#141A22;
+    --panel:#182029;
+    --panel-2:#1F2833;
+    --line:rgba(200,225,255,.09);
+    --line-2:rgba(200,225,255,.15);
+    --text:#EAF0F6;
+    --muted:#93A2B2;
+    --chrome:#C7D2DE;
+    --chrome-dim:#7C8A99;
+    --teal:#25C7BC;
+    --teal-hi:#54EADD;
+    --teal-lo:#159E96;
+    --orchid:#B77BE0;
+    --orchid-hi:#CE9BF0;
+    --amber:#F3B63C;
+    --display:'Oranienbaum', 'Times New Roman', Georgia, serif;
+    --body:'Yantramanav', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --wrap:1160px;
+    --candy:linear-gradient(90deg,var(--teal-lo),var(--teal) 38%,var(--orchid) 92%);
+    --candy-soft:linear-gradient(120deg,var(--teal),var(--orchid));
+  }
+
+  *{box-sizing:border-box}
+  html,body{overflow-x:clip}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--text);
+    font-family:var(--body);
+    font-size:16px;
+    font-weight:400;
+    line-height:1.68;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{margin:0;font-family:var(--display);font-weight:400;line-height:1.02;text-wrap:balance;letter-spacing:.01em}
+
+  .wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:22px}
+
+  .eyebrow{
+    font-family:var(--body);
+    font-weight:700;
+    font-size:.74rem;
+    letter-spacing:.24em;
+    text-transform:uppercase;
+    color:var(--teal-hi);
+    display:inline-flex;align-items:center;gap:.6em;
+    margin:0;
+  }
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--candy);border-radius:2px}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(12,16,22,.74);
+    backdrop-filter:blur(14px) saturate(1.25);
+    -webkit-backdrop-filter:blur(14px) saturate(1.25);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{
+    display:flex;align-items:center;gap:14px;
+    padding-block:12px;
+    min-width:0;
+  }
+  .brand{display:flex;align-items:center;gap:12px;min-width:0;flex:1}
+  .badge{
+    flex:0 0 auto;width:44px;height:44px;border-radius:11px;
+    display:grid;place-items:center;
+    background:linear-gradient(150deg,#1d2732,#10151b);
+    border:1px solid var(--line-2);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.14), 0 2px 10px rgba(0,0,0,.45);
+    font-family:var(--display);font-size:1.6rem;line-height:1;
+    color:transparent;background-clip:padding-box;
+    position:relative;
+  }
+  .badge span{
+    background:var(--candy-soft);-webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .brand-name{min-width:0}
+  .brand-name b{
+    display:block;font-family:var(--display);font-weight:400;
+    font-size:1.32rem;letter-spacing:.02em;
+    line-height:1.02;color:var(--text);white-space:nowrap;
+  }
+  .brand-name em{
+    display:block;font-style:normal;font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;
+    color:var(--chrome-dim);font-weight:600;margin-top:3px;white-space:nowrap;
+  }
+  nav.links{display:flex;gap:26px;align-items:center;margin-left:auto}
+  nav.links a{font-size:.9rem;color:var(--muted);font-weight:500}
+  nav.links a:hover{color:var(--text)}
+
+  .btn{
+    font-family:var(--body);font-weight:600;
+    display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+    border-radius:11px;padding:.72em 1.15em;font-size:.95rem;
+    cursor:pointer;border:1px solid transparent;white-space:nowrap;
+    transition:transform .12s ease, box-shadow .2s ease, background .2s ease;
+  }
+  .btn:focus-visible{outline:3px solid var(--teal-hi);outline-offset:2px}
+  .btn-candy{
+    color:#08211f;font-weight:700;
+    background:linear-gradient(180deg,var(--teal-hi),var(--teal) 50%,var(--teal-lo));
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.4), 0 6px 20px rgba(37,199,188,.32);
+  }
+  .btn-candy:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.5), 0 10px 28px rgba(37,199,188,.48)}
+  .btn-ghost{
+    color:var(--text);
+    background:linear-gradient(180deg,#212a34,#161c24);
+    border:1px solid var(--line-2);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.1);
+  }
+  .btn-ghost:hover{transform:translateY(-1px);border-color:var(--orchid)}
+  .header-call{flex:0 0 auto}
+  .header-call .btn{padding-inline:.9em}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden;background:#080b0f}
+  .hero-media{position:absolute;inset:0;z-index:0}
+  .hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 42%;opacity:.5}
+  .hero-media::after{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(120% 95% at 84% 10%, rgba(37,199,188,.22), transparent 52%),
+      radial-gradient(110% 90% at 12% 90%, rgba(183,123,224,.18), transparent 55%),
+      linear-gradient(180deg, rgba(8,11,15,.74) 0%, rgba(8,11,15,.56) 44%, rgba(12,16,22,.97) 100%),
+      linear-gradient(90deg, rgba(8,11,15,.92) 0%, rgba(8,11,15,.36) 62%, rgba(8,11,15,.14) 100%);
+  }
+  .hero-inner{position:relative;z-index:2;padding-block:98px 88px}
+  .hero-inner .eyebrow{color:#d6e6ec}
+  .hero h1{
+    font-size:clamp(2.9rem,8.2vw,5.9rem);
+    letter-spacing:.006em;
+    margin:.3em 0 .12em;max-width:16ch;
+  }
+  .hero h1 .em{
+    color:transparent;
+    background:var(--candy);
+    -webkit-background-clip:text;background-clip:text;
+    filter:drop-shadow(0 2px 12px rgba(37,199,188,.32));
+  }
+  .lead{font-size:clamp(1.06rem,2.3vw,1.3rem);color:#c6d0da;max-width:54ch;margin:.25em 0 0;font-weight:300}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .hero-cta .btn{font-size:1.02rem;padding:.85em 1.4em}
+
+  .ratingchip{
+    display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;
+    margin-top:30px;padding:11px 17px;border-radius:13px;
+    background:rgba(16,21,27,.72);border:1px solid var(--line-2);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.08);
+  }
+  .stars{position:relative;display:inline-block;font-size:1.05rem;line-height:1;letter-spacing:2px}
+  .stars::before{content:"★★★★★";color:rgba(255,255,255,.18)}
+  .stars::after{content:"★★★★★";color:var(--amber);position:absolute;left:0;top:0;width:var(--pct,96%);overflow:hidden;white-space:nowrap}
+  .ratingchip b{font-family:var(--display);font-size:1.5rem;color:var(--text);line-height:1}
+  .ratingchip small{font-size:.82rem;color:var(--muted)}
+  .ratingchip .g{color:var(--chrome);font-weight:600}
+
+  /* ---------- Section frame ---------- */
+  section{position:relative}
+  .sec{padding-block:78px}
+  .sec-head{max-width:60ch}
+  .sec-head h2{font-size:clamp(2rem,4.8vw,3.15rem);margin-top:.3em}
+  .sec-head p{color:var(--muted);font-size:1.07rem;margin:.7em 0 0;font-weight:300}
+  .grad{color:transparent;background:var(--candy);-webkit-background-clip:text;background-clip:text}
+
+  /* ---------- Angle / storefront ---------- */
+  .angle{background:linear-gradient(180deg,var(--ink-2),var(--ink));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .angle-grid{display:grid;grid-template-columns:1.08fr 1fr;gap:46px;align-items:center}
+  .angle-points{display:grid;gap:18px;margin-top:26px}
+  .apoint{display:flex;gap:15px;min-width:0}
+  .apoint .ic{flex:0 0 auto;width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+    background:linear-gradient(150deg,#1e2833,#141a22);border:1px solid var(--line-2);color:var(--teal-hi)}
+  .apoint b{display:block;font-family:var(--display);font-size:1.24rem;letter-spacing:.01em;color:var(--text)}
+  .apoint p{margin:.15em 0 0;color:var(--muted);font-size:.98rem;font-weight:300}
+  .angle-card{
+    position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line-2);
+    background:var(--panel);box-shadow:0 20px 48px rgba(0,0,0,.5);
+  }
+  .angle-card img{width:100%;height:360px;object-fit:cover}
+  .angle-card figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:15px 17px;
+    background:linear-gradient(0deg,rgba(8,11,15,.94),transparent);
+    font-size:.87rem;color:#cfd8e2;font-weight:300;
+  }
+
+  /* ---------- Services ---------- */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .card{
+    position:relative;background:linear-gradient(180deg,var(--panel),var(--ink-3));
+    border:1px solid var(--line);border-radius:16px;padding:26px 22px 24px;
+    overflow:hidden;min-width:0;
+    transition:transform .16s ease, border-color .2s ease;
+  }
+  .card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--candy);opacity:.9}
+  .card:hover{transform:translateY(-3px);border-color:var(--line-2)}
+  .card .num{font-family:var(--display);font-size:1rem;color:var(--chrome-dim);letter-spacing:.1em}
+  .card h3{font-size:1.5rem;margin:.4em 0 .3em;color:var(--text);letter-spacing:.01em}
+  .card p{color:var(--muted);font-size:.99rem;margin:0;font-weight:300}
+
+  /* ---------- Motorcycle feature ---------- */
+  .moto{background:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .moto-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:46px;align-items:center}
+  .moto-card{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line-2);
+    background:var(--panel);box-shadow:0 20px 48px rgba(0,0,0,.5)}
+  .moto-card img{width:100%;height:380px;object-fit:cover}
+  .moto-card figcaption{position:absolute;left:0;right:0;bottom:0;padding:15px 17px;
+    background:linear-gradient(0deg,rgba(8,11,15,.94),transparent);font-size:.87rem;color:#cfd8e2;font-weight:300}
+  .moto-list{display:grid;gap:12px;margin-top:22px}
+  .moto-list li{display:flex;gap:12px;align-items:flex-start;color:var(--muted);font-weight:300;font-size:1.01rem;list-style:none}
+  .moto-list li::before{content:"";flex:0 0 auto;margin-top:.5em;width:8px;height:8px;border-radius:2px;background:var(--candy-soft)}
+  .moto-list{padding:0;margin-inline:0}
+
+  /* ---------- Process ---------- */
+  .arc{background:linear-gradient(180deg,var(--ink),var(--ink-2));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:42px;counter-reset:step}
+  .step{position:relative;padding:28px 24px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,var(--panel),var(--ink-3));min-width:0}
+  .step::before{
+    counter-increment:step;content:counter(step,decimal-leading-zero);
+    font-family:var(--display);font-size:2.7rem;line-height:1;
+    color:transparent;background:var(--candy);-webkit-background-clip:text;background-clip:text;
+    display:block;margin-bottom:10px;
+  }
+  .step h3{font-size:1.4rem;color:var(--text);margin-bottom:.3em}
+  .step p{color:var(--muted);font-size:.98rem;margin:0;font-weight:300}
+
+  /* ---------- Work gallery ---------- */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:38px}
+  .shot{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line-2);background:var(--panel);aspect-ratio:4/5;min-width:0}
+  .shot img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .shot:hover img{transform:scale(1.05)}
+  .shot figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:16px 14px 13px;
+    background:linear-gradient(0deg,rgba(7,10,13,.94),rgba(7,10,13,.15) 72%,transparent);
+    font-family:var(--display);font-size:1.12rem;letter-spacing:.02em;color:#eef3f8;
+  }
+  .placeholder-note{
+    margin-top:20px;font-size:.84rem;color:var(--chrome-dim);
+    display:flex;align-items:center;gap:9px;font-weight:300;
+  }
+  .placeholder-note::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px var(--teal)}
+
+  /* ---------- Testimonials ---------- */
+  .reviews{background:var(--ink-2);border-top:1px solid var(--line)}
+  .rev-top{display:flex;flex-wrap:wrap;align-items:flex-end;gap:24px;justify-content:space-between}
+  .rev-score{display:flex;align-items:center;gap:16px}
+  .rev-score .big{font-family:var(--display);font-size:3.6rem;line-height:.9;color:var(--text)}
+  .rev-score .meta span{display:block}
+  .rev-score .meta .g{color:var(--chrome);font-weight:600;font-size:.92rem;margin-top:5px}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  .quote{
+    background:linear-gradient(180deg,var(--panel),var(--ink-3));
+    border:1px solid var(--line);border-radius:16px;padding:24px 22px;min-width:0;
+    display:flex;flex-direction:column;gap:13px;
+  }
+  .qstars{font-size:.98rem;letter-spacing:2px;line-height:1;color:var(--amber)}
+  .quote p{margin:0;font-size:1.03rem;color:#dce2ea;line-height:1.62;font-weight:300}
+  .quote .who{font-family:var(--body);font-weight:600;font-size:.9rem;color:var(--muted);margin-top:auto}
+  .quote .who .g{color:var(--chrome-dim);font-weight:500}
+
+  /* ---------- Area / contact ---------- */
+  .area-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+  .arealist{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .pill{
+    font-size:.9rem;font-weight:500;color:var(--text);
+    padding:.5em 1em;border-radius:999px;border:1px solid var(--line-2);
+    background:linear-gradient(180deg,#212a34,#161c24);
+  }
+  .info{display:grid;gap:16px;margin-top:8px}
+  .inforow{display:flex;gap:14px;align-items:flex-start}
+  .inforow .ic{flex:0 0 auto;width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+    background:linear-gradient(150deg,#1e2833,#141a22);border:1px solid var(--line-2);color:var(--teal-hi)}
+  .inforow b{display:block;font-family:var(--body);font-weight:700;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--chrome-dim)}
+  .inforow a,.inforow span{color:var(--text);font-size:1.05rem;font-weight:300}
+  .inforow a:hover{color:var(--teal-hi)}
+
+  .final{
+    position:relative;overflow:hidden;
+    background:linear-gradient(180deg,var(--ink),#080b0f);
+    border-top:1px solid var(--line);
+  }
+  .final::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(70% 120% at 30% 0%, rgba(37,199,188,.18), transparent 60%),
+      radial-gradient(70% 120% at 78% 10%, rgba(183,123,224,.16), transparent 62%);
+    pointer-events:none;
+  }
+  .final .inner{position:relative;text-align:center;padding-block:82px}
+  .final h2{font-size:clamp(2.2rem,5.6vw,3.7rem)}
+  .final p{color:#c6d0da;font-size:1.12rem;max-width:48ch;margin:.7em auto 0;font-weight:300}
+  .final .hero-cta{justify-content:center}
+  .final .sms{font-size:.9rem;color:var(--muted);margin-top:18px;font-weight:300}
+
+  /* ---------- Footer ---------- */
+  footer{background:#070a0d;border-top:1px solid var(--line);padding-block:46px 34px}
+  .foot-grid{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;align-items:flex-start}
+  .foot-brand b{font-family:var(--display);font-size:1.55rem;letter-spacing:.02em;color:var(--text)}
+  .foot-brand p{color:var(--muted);font-size:.93rem;margin:.5em 0 0;max-width:36ch;font-weight:300}
+  .foot-col b{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--chrome-dim);margin-bottom:10px;font-weight:700}
+  .foot-col a,.foot-col span{display:block;color:var(--muted);font-size:.95rem;margin-bottom:6px;font-weight:300}
+  .foot-col a:hover{color:var(--text)}
+  .foot-bottom{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:var(--chrome-dim)}
+  .foot-bottom a{color:var(--chrome);font-weight:500}
+  .demo-tag{color:var(--teal-hi);font-weight:600}
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:900px){
+    .cards{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .angle-grid,.area-grid,.moto-grid{grid-template-columns:1fr;gap:32px}
+    .moto-card{order:-1}
+    .rev-grid{grid-template-columns:1fr}
+    nav.links{display:none}
+  }
+  @media (max-width:560px){
+    .sec{padding-block:58px}
+    .hero-inner{padding-block:76px 66px}
+    .cards{grid-template-columns:1fr}
+    .brand-name b{white-space:normal;font-size:1.06rem;line-height:1.16;max-width:11em}
+    .brand-name em{white-space:normal}
+    .badge{width:40px;height:40px;font-size:1.4rem}
+    .header-call .btn{font-size:.9rem}
+    .hero-cta .btn{flex:1 1 auto}
+    .rev-score .big{font-size:2.9rem}
+    .angle-card img,.moto-card img{height:280px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Custom Classic's Collision and Motorcycle Refinishing home">
+      <span class="badge" aria-hidden="true"><span>CC</span></span>
+      <span class="brand-name">
+        <b>Custom Classic's</b>
+        <em>Collision &amp; Motorcycle Refinishing · Brandon</em>
+      </span>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#motorcycles">Motorcycles</a>
+      <a href="#process">Process</a>
+      <a href="#work">Our Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-call">
+      <a class="btn btn-candy" href="tel:+18136819544">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>(813) 681-9544</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-media" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1783791088594-acc82bbb7199?auto=format&fit=crop&w=1700&q=80" alt="">
+    </div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Collision &amp; Motorcycle Refinishing · Brandon, FL</p>
+      <h1>A finish that looks <span class="em">factory&nbsp;flawless.</span></h1>
+      <p class="lead">Custom Classic's brings cars and motorcycles back to a deep, even, mirror-clean finish — collision repair, custom paint, chrome deletes and more. Honest flat quotes, work that speaks for itself.</p>
+      <div class="hero-cta">
+        <a class="btn btn-candy" href="tel:+18136819544">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call for a quote
+        </a>
+        <a class="btn btn-ghost" href="sms:+18136819544">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Text us a photo
+        </a>
+      </div>
+      <div class="ratingchip">
+        <span class="stars" style="--pct:96%" aria-hidden="true"></span>
+        <b>4.8</b>
+        <small><span class="g">Google</span> · 273 reviews</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANGLE: don't judge by the storefront -->
+  <section class="angle sec" id="about">
+    <div class="wrap angle-grid">
+      <div class="reveal">
+        <p class="eyebrow">Don't judge it by the storefront</p>
+        <h2>The paint tells you <span class="grad">everything</span></h2>
+        <p style="color:var(--muted);font-size:1.07rem;margin:.7em 0 0;font-weight:300">More than one customer has admitted they were skeptical pulling up — then completely blown away when they saw the work. That's the whole point. What matters is the panel, the color match and the finish, and the shop's crew, led by Tyson, obsesses over all three. Flawless paint at an honest flat quote, not a vague hourly rate.</p>
+        <div class="angle-points">
+          <div class="apoint">
+            <span class="ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <div><b>Flat quotes, up front</b><p>Where other shops give you a vague hourly rate, you get a clear price on the actual job — no surprises at pickup.</p></div>
+          </div>
+          <div class="apoint">
+            <span class="ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+            <div><b>Asks before you have to</b><p>While parts are already off, the crew asks if there's anything else you want handled — so you're not back next month for the little stuff.</p></div>
+          </div>
+          <div class="apoint">
+            <span class="ic" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.09 6.26L20.5 9.5l-5 4 1.9 6.5L12 16.5 6.6 20l1.9-6.5-5-4 6.41.26L12 3z"/></svg></span>
+            <div><b>Cars and motorcycles</b><p>Collision and custom paint on daily drivers, plus full motorcycle refinishing — a range most body shops don't touch.</p></div>
+          </div>
+        </div>
+      </div>
+      <figure class="angle-card reveal" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1674632917616-051b4d6970e3?auto=format&fit=crop&w=900&q=80" loading="lazy" alt="A gloved painter laying an even coat of primer across a car hood inside a professional spray booth.">
+        <figcaption>Every coat laid down in a controlled booth for an even, factory-clean finish.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">What we do</p>
+        <h2>Bodywork, paint &amp; finish</h2>
+        <p>From accident repair to custom color, and the small details that make a car look brand new again.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="num">01</span>
+          <h3>Collision Repair</h3>
+          <p>Bumpers, fenders, panels and doors straightened and rebuilt after an accident — back to proper shape, fit and finish.</p>
+        </article>
+        <article class="card reveal">
+          <span class="num">02</span>
+          <h3>Automotive Paint</h3>
+          <p>Single panels to full repaints, color-matched and blended for a deep, even finish that reads seamlessly across the car.</p>
+        </article>
+        <article class="card reveal">
+          <span class="num">03</span>
+          <h3>Motorcycle Refinishing</h3>
+          <p>Tanks, fenders and fairings stripped, prepped and refinished — factory colors or a full custom job on your bike.</p>
+        </article>
+        <article class="card reveal">
+          <span class="num">04</span>
+          <h3>Chrome Deletes</h3>
+          <p>Chrome trim and accents blacked out or refinished for a cleaner, custom look — done right so it lasts.</p>
+        </article>
+        <article class="card reveal">
+          <span class="num">05</span>
+          <h3>Headlight Restoration</h3>
+          <p>Cloudy, yellowed headlights brought back to clear — better looks and better light on the road.</p>
+        </article>
+        <article class="card reveal">
+          <span class="num">06</span>
+          <h3>Clear Bra &amp; Paint Correction</h3>
+          <p>Paint protection film and correction to remove swirls and bring back gloss — protecting the finish you paid for.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOTORCYCLE FEATURE -->
+  <section class="moto sec" id="motorcycles">
+    <div class="wrap moto-grid">
+      <div class="reveal">
+        <p class="eyebrow">The part most body shops skip</p>
+        <h2>Motorcycle <span class="grad">refinishing</span></h2>
+        <p style="color:var(--muted);font-size:1.07rem;margin:.7em 0 0;font-weight:300">Bikes aren't an afterthought here. Tanks, fenders and fairings get the same booth, the same prep and the same eye for a flawless finish as any car — whether you want your factory color made new again or something built from scratch.</p>
+        <ul class="moto-list">
+          <li>Tank, fender &amp; fairing refinishing in factory or custom colors</li>
+          <li>Full custom paint — candy coats, metalflake and clear</li>
+          <li>Chrome deletes and blacked-out trim on your bike</li>
+          <li>Repair and refinish after a drop or scrape</li>
+        </ul>
+      </div>
+      <figure class="moto-card reveal" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1780853740000-441ba8208ed5?auto=format&fit=crop&w=1000&q=80" loading="lazy" alt="A custom cruiser motorcycle with a deep graphite finish and polished chrome pipes.">
+        <figcaption>Deep, even finishes and clean chrome — the same standard as the cars.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="arc sec" id="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">How it goes</p>
+        <h2>Three steps, no runaround</h2>
+        <p>From the first honest quote to the moment you see the finish — clear communication the whole way through.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>Quote &amp; Plan</h3>
+          <p>Bring it by or text a photo. You get a straight look at the work and a flat quote — plus a heads-up on anything worth handling while it's apart.</p>
+        </div>
+        <div class="step reveal">
+          <h3>Prep &amp; Refinish</h3>
+          <p>Panels are repaired or replaced, then prepped, primed and painted in a controlled booth — color-matched and blended by hand.</p>
+        </div>
+        <div class="step reveal">
+          <h3>Finish &amp; Detail</h3>
+          <p>Reassembled, buffed and checked over. You pick up a car or bike with a finish that looks the way it should — flawless.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK GALLERY -->
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Our work</p>
+        <h2>The finish is the proof</h2>
+        <p>Bodywork and paint you can only really judge by the result — a color match, an edge, a gloss that disappears into the car.</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot reveal">
+          <img src="https://images.unsplash.com/photo-1674632917668-6237bad1347d?auto=format&fit=crop&w=640&q=80" loading="lazy" alt="A bare-metal car fender masked off and prepped in a spray booth before refinishing.">
+          <figcaption>Prep &amp; bodywork</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <img src="https://images.unsplash.com/photo-1783668992941-a52bb1f59c42?auto=format&fit=crop&w=640&q=80" loading="lazy" alt="A custom chopper motorcycle with hand-painted orange flame graphics along the tank.">
+          <figcaption>Custom motorcycle paint</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <img src="https://images.unsplash.com/photo-1776073455776-f6eb705a2aab?auto=format&fit=crop&w=640&q=80" loading="lazy" alt="A touring motorcycle finished in a custom airbrushed smoke-and-cloud paint scheme.">
+          <figcaption>Airbrush &amp; custom</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <img src="https://images.unsplash.com/photo-1515569067071-ec3b51335dd0?auto=format&fit=crop&w=640&q=80" loading="lazy" alt="Close-up of a crystal-clear restored headlight against deep glossy red paint.">
+          <figcaption>Headlight &amp; gloss</figcaption>
+        </figure>
+      </div>
+      <p class="placeholder-note">Placeholder photos for the demo — we'll swap in real before-and-afters of Custom Classic's own work before launch.</p>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews sec" id="reviews">
+    <div class="wrap">
+      <div class="rev-top reveal">
+        <div class="sec-head" style="margin:0">
+          <p class="eyebrow">What customers say</p>
+          <h2>Skeptical, then sold</h2>
+        </div>
+        <div class="rev-score">
+          <span class="big">4.8</span>
+          <div class="meta">
+            <span class="stars" style="--pct:96%" aria-hidden="true"></span>
+            <span class="g">273 Google reviews</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="rev-grid">
+        <figure class="quote reveal">
+          <div class="qstars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"I'll be honest — I was a little skeptical when I first pulled up. But I was completely blown away. The paint job was flawless. Don't judge this place by the outside."</p>
+          <figcaption class="who">Adolfo Rivera · <span class="g">Google</span></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <div class="qstars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"20 out of 10. Other places gave me outrageous quotes and vague hourly rates. Custom Classic's gave me clarity and a fair flat price, and the work was perfect."</p>
+          <figcaption class="who">Olga Roman · <span class="g">Google</span></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <div class="qstars" aria-label="5 out of 5 stars">★★★★★</div>
+          <p>"Manny handled my chrome delete and headlight restoration and it came out clean. No hard sell, no runaround — the quality speaks for itself."</p>
+          <figcaption class="who">Casey Summers · <span class="g">Google</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREA -->
+  <section class="sec" id="area">
+    <div class="wrap area-grid">
+      <div class="reveal">
+        <p class="eyebrow">Where we are</p>
+        <h2>Brandon &amp; greater Tampa</h2>
+        <p style="color:var(--muted);font-size:1.07rem;margin:.7em 0 0;font-weight:300">Based on West Brandon Boulevard and serving drivers and riders across the Tampa area. Bring the car or bike by, or text a photo to get a flat quote started.</p>
+        <div class="arealist">
+          <span class="pill">Brandon</span>
+          <span class="pill">Riverview</span>
+          <span class="pill">Valrico</span>
+          <span class="pill">Tampa</span>
+          <span class="pill">Hillsborough County</span>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="info">
+          <div class="inforow">
+            <span class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div>
+              <b>Shop</b>
+              <a href="https://maps.google.com/?q=1018+W+Brandon+Blvd+%23110+Brandon+FL+33511" target="_blank" rel="noopener">1018 W Brandon Blvd #110<br>Brandon, FL 33511</a>
+            </div>
+          </div>
+          <div class="inforow">
+            <span class="ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <div>
+              <b>Call or Text</b>
+              <a href="tel:+18136819544">(813) 681-9544</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final" id="contact">
+    <div class="wrap inner reveal">
+      <p class="eyebrow" style="justify-content:center">Ready when you are</p>
+      <h2>Let's make it<br>flawless</h2>
+      <p>Call for a straight, flat quote — or text a photo of the car or bike and we'll take it from there.</p>
+      <div class="hero-cta">
+        <a class="btn btn-candy" href="tel:+18136819544">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (813) 681-9544
+        </a>
+        <a class="btn btn-ghost" href="sms:+18136819544">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Text a photo
+        </a>
+      </div>
+      <p class="sms">Text-friendly — send a photo of the damage or the bike and we'll get you a flat quote.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>Custom Classic's</b>
+        <p>Collision repair, automotive paint and motorcycle refinishing in Brandon, FL — a finish that looks factory flawless.</p>
+      </div>
+      <div class="foot-col">
+        <b>Contact</b>
+        <a href="tel:+18136819544">(813) 681-9544</a>
+        <a href="sms:+18136819544">Text us</a>
+        <a href="https://maps.google.com/?q=1018+W+Brandon+Blvd+%23110+Brandon+FL+33511" target="_blank" rel="noopener">1018 W Brandon Blvd #110<br>Brandon, FL 33511</a>
+      </div>
+      <div class="foot-col">
+        <b>Service Area</b>
+        <span>Brandon</span>
+        <span>Riverview &amp; Valrico</span>
+        <span>Tampa</span>
+        <span>Hillsborough County</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Custom Classic's Collision and Motorcycle Refinishing · <span class="demo-tag">Demo site</span></span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Fade-in on scroll (respects reduced-motion via CSS)
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(e){e.classList.add('in')});
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:0.14, rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e)});
+  })();
+</script>
+
+<!-- LocalBusiness structured data -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"AutoBodyShop",
+  "name":"Custom Classic's Collision and Motorcycle Refinishing",
+  "image":"https://images.unsplash.com/photo-1783791088594-acc82bbb7199?auto=format&fit=crop&w=1200&q=80",
+  "url":"https://wilsonramstead.github.io/custom-classics-collision/",
+  "telephone":"+1-813-681-9544",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"1018 W Brandon Blvd #110",
+    "addressLocality":"Brandon",
+    "addressRegion":"FL",
+    "postalCode":"33511",
+    "addressCountry":"US"
+  },
+  "areaServed":["Brandon, FL","Riverview, FL","Valrico, FL","Tampa, FL","Hillsborough County, FL"],
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.8",
+    "reviewCount":"273"
+  }
+}
+</script>
+
+</body>
+</html>
